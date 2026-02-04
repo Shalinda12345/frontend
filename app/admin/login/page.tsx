@@ -28,7 +28,7 @@ export default function AdminLogin() {
     <div className="flex justify-center items-center h-screen bg-gray-100">
       <form
         onSubmit={handleSubmit}
-        className="p-10 bg-white shadow-lg rounded-lg flex flex-col gap-4"
+        className="p-10 bg-red shadow-lg rounded-lg flex flex-col gap-4"
       >
         <h1 className="text-xl font-bold text-red-600">Admin Portal</h1>
         <input
